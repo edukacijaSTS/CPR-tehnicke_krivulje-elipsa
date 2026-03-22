@@ -1,0 +1,6 @@
+(function(){var loadHandler=window['sl_{DAA03596-B0E0-4DE8-8D27-FB4028852E80}'];loadHandler&&loadHandler(0, '<div id="spr0_3549990"><div id="spr1_3549990" class="kern slide"><img id="img5_3549990" src="data/img5.png" width="960px" height="720px" alt="" style="left:0px;top:0px;"/></div><div id="spr2_3549990" class="kern slide"><div id="spr3_3549990"><img id="img0_3549990" src="data/img0.jpg" width="960" height="720" alt="Imagen F"/></div><div id="spr4_3549990" style="left:86.834px;top:32.33px;"><img id="img1_3549990" src="data/img1.gif" width="177.619" height="99.428" alt="!cid_005101c90c2d$23b054b0$a69f7457@m2mrxiuv4d0gwo"/></div><div id="spr5_3549990" style="left:114px;top:442.5px;"><img id="img2_3549990" src="data/img2.png" width="693.75" height="192.75" alt="\
+REDOVNO IZVRŠAVAJTE SVOJE OBVEZE\
+UČENJE NIJE MUČENJE\
+\
+Repetitio est mater studiorum ! (hrv. Ponavljanje je majka znanja !) \
+"/></div><div id="spr6_3549990" style="left:691.228px;top:38.333px;"><img id="img3_3549990" src="data/img3.png" width="229.5" height="229.5" alt="" style="left:0.063px;top:0.063px;"/></div><div id="spr7_3549990" style="left:85.5px;top:171px;"><img id="img4_3549990" src="data/img4.png" width="502.5" height="142.5" alt="CRTANJE POMOĆU RAČUNALA"/></div></div></div>');})();
